@@ -1,0 +1,72 @@
+{
+  "expo": {
+    "name": "Kumar Milk Distributors",
+    "slug": "kumar-milk-distributors",
+    "version": "1.0.2",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "statusBar": {
+      "style": "dark",
+      "backgroundColor": "transparent",
+      "translucent": false
+    },
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#54a9f7"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.kumarmilk.distributor",
+      "buildNumber": "3",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#54a9f7"
+      },
+      "package": "com.kumarmilk.distributor",
+      "versionCode": 3,
+      "permissions": [
+        "INTERNET",
+        "ACCESS_NETWORK_STATE",
+        "INTERNET",
+        "ACCESS_NETWORK_STATE"
+      ],
+      "statusBar": {
+        "backgroundColor": "transparent",
+        "translucent": false
+      }
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro"
+    },
+    "plugins": [
+      "expo-secure-store"
+    ],
+    "scheme": "kumar-milk-distributor",
+    "extra": {
+      "apiBaseUrl": "https://api-kumarmilk.vercel.app/api",
+      "enableDemoMode": false,
+      "ENV": "production",
+      "eas": {
+        "projectId": "80d70b6e-6b86-4127-a82e-195e040dabc6"
+      }
+    },
+    "runtimeVersion": {
+      "policy": "appVersion"
+    },
+    "updates": {
+      "url": "https://u.expo.dev/80d70b6e-6b86-4127-a82e-195e040dabc6"
+    }
+  }
+}
